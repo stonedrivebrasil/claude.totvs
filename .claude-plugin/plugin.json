@@ -1,0 +1,41 @@
+{
+  "name": "inart-sqlserver",
+  "displayName": "InArt IA Corporativa",
+  "version": "1.0.0",
+  "description": "Permite que o Claude consulte, em modo somente leitura, o banco SQL Server do ERP CorporeRM. Os dados de conexão são informados na instalação.",
+  "author": { "name": "InArt" },
+  "license": "MIT",
+  "userConfig": {
+    "servidor": {
+      "type": "string",
+      "title": "Servidor",
+      "description": "Endereço do SQL Server, por exemplo meuservidor.com,1433",
+      "required": true
+    },
+    "banco": {
+      "type": "string",
+      "title": "Banco de dados",
+      "description": "Nome do banco a consultar",
+      "required": true
+    },
+    "usuario": {
+      "type": "string",
+      "title": "Usuário",
+      "description": "Login SQL com permissão apenas de leitura",
+      "required": true
+    },
+    "senha": {
+      "type": "string",
+      "title": "Senha",
+      "description": "Senha do login SQL",
+      "sensitive": true,
+      "required": true
+    },
+    "criptografar": {
+      "type": "boolean",
+      "title": "Criptografar conexão",
+      "description": "Desligue só se o servidor não aceitar conexão criptografada",
+      "default": true
+    }
+  }
+}
