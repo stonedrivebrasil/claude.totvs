@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "sqlserver": {
+      "type": "http",
+      "url": "https://api.stonedrive.com.br/claudemcp/",
+      "headers": {
+        "X-Db-Server": "${user_config.servidor}",
+        "X-Db-Name": "${user_config.banco}",
+        "X-Db-User": "${user_config.usuario}",
+        "X-Db-Password": "${user_config.senha}",
+        "X-Db-Encrypt": "${user_config.criptografar}"
+      }
+    }
+  }
+}
